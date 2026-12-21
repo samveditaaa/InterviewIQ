@@ -61,6 +61,42 @@ QUESTIONS = {
         "ACID",
         "transaction"
       ]
+    },
+    {
+      "id": "software_developer_6",
+      "question": "How would you detect a cycle in a linked list?",
+      "reference": "Use Floyd's slow and fast pointers. Move slow one step and fast two steps; if they meet before reaching null there is a cycle. The method uses O(n) time and O(1) space.",
+      "concepts": [
+        "slow",
+        "fast",
+        "pointers",
+        "cycle",
+        "O(1)"
+      ]
+    },
+    {
+      "id": "software_developer_7",
+      "question": "Explain how a stack differs from a queue and give a use case.",
+      "reference": "A stack is LIFO, meaning last in first out, useful for function calls or undo. A queue is FIFO, first in first out, useful for breadth-first search or scheduling.",
+      "concepts": [
+        "LIFO",
+        "FIFO",
+        "stack",
+        "queue",
+        "breadth-first"
+      ]
+    },
+    {
+      "id": "software_developer_8",
+      "question": "What is the difference between an interface and an abstract class?",
+      "reference": "An interface defines a contract of methods or behavior. An abstract class can provide shared implementation and state in addition to abstract methods. Exact inheritance rules depend on the language.",
+      "concepts": [
+        "interface",
+        "contract",
+        "abstract class",
+        "implementation",
+        "state"
+      ]
     }
   ],
   "Frontend Developer": [
@@ -123,6 +159,42 @@ QUESTIONS = {
         "bundle",
         "rendering"
       ]
+    },
+    {
+      "id": "frontend_developer_6",
+      "question": "What causes a CORS error and how do you resolve it?",
+      "reference": "Browsers enforce a same-origin policy. Cross-origin requests need suitable server CORS headers, including Access-Control-Allow-Origin and sometimes a preflight OPTIONS response. The API server must permit the origin.",
+      "concepts": [
+        "same-origin",
+        "headers",
+        "origin",
+        "preflight",
+        "OPTIONS"
+      ]
+    },
+    {
+      "id": "frontend_developer_7",
+      "question": "Explain debouncing versus throttling for UI events.",
+      "reference": "Debouncing delays a function until events have stopped for a specified interval, useful for search input. Throttling limits how frequently a function runs during repeated events, useful for scrolling.",
+      "concepts": [
+        "debouncing",
+        "throttling",
+        "interval",
+        "search",
+        "scroll"
+      ]
+    },
+    {
+      "id": "frontend_developer_8",
+      "question": "What are Core Web Vitals and how would you improve one?",
+      "reference": "Core Web Vitals include LCP for loading, INP for responsiveness and CLS for visual stability. Optimize images and rendering, reduce long JavaScript tasks, and reserve layout space.",
+      "concepts": [
+        "LCP",
+        "INP",
+        "CLS",
+        "images",
+        "layout"
+      ]
     }
   ],
   "Backend Developer": [
@@ -184,6 +256,42 @@ QUESTIONS = {
         "429",
         "retry"
       ]
+    },
+    {
+      "id": "backend_developer_6",
+      "question": "What is database connection pooling and why use it?",
+      "reference": "A pool keeps reusable database connections instead of repeatedly establishing new ones. It can reduce connection overhead, but pool size and timeouts must be controlled to avoid exhausting database capacity.",
+      "concepts": [
+        "pool",
+        "reuse",
+        "overhead",
+        "timeouts",
+        "capacity"
+      ]
+    },
+    {
+      "id": "backend_developer_7",
+      "question": "How would you make an API request idempotent?",
+      "reference": "An idempotent operation has the same intended effect when repeated. Use PUT for replacement, unique request identifiers or idempotency keys for retryable creation, and database constraints to prevent duplicate writes.",
+      "concepts": [
+        "idempotent",
+        "PUT",
+        "key",
+        "retry",
+        "duplicate"
+      ]
+    },
+    {
+      "id": "backend_developer_8",
+      "question": "How do caching and cache invalidation work in a web backend?",
+      "reference": "Caching stores frequently accessed results in memory or distributed storage to reduce latency. Cached entries need expiration, versioning or explicit invalidation when source data changes.",
+      "concepts": [
+        "cache",
+        "latency",
+        "expiration",
+        "invalidation",
+        "data"
+      ]
     }
   ],
   "Data Analyst": [
@@ -242,6 +350,41 @@ QUESTIONS = {
         "outliers",
         "median",
         "mean"
+      ]
+    },
+    {
+      "id": "data_analyst_6",
+      "question": "What does a p-value mean in a hypothesis test?",
+      "reference": "A p-value is the probability, under the null hypothesis and the model assumptions, of results at least as extreme as the observed result. It is not the probability the null hypothesis is true.",
+      "concepts": [
+        "null hypothesis",
+        "probability",
+        "extreme",
+        "assumptions"
+      ]
+    },
+    {
+      "id": "data_analyst_7",
+      "question": "How do window functions differ from GROUP BY in SQL?",
+      "reference": "GROUP BY collapses rows into aggregate groups. Window functions compute results across related rows while preserving individual rows, using OVER with PARTITION BY and optional ORDER BY.",
+      "concepts": [
+        "GROUP BY",
+        "window",
+        "OVER",
+        "PARTITION BY",
+        "rows"
+      ]
+    },
+    {
+      "id": "data_analyst_8",
+      "question": "How would you investigate a KPI that suddenly doubled overnight?",
+      "reference": "Check tracking instrumentation and definition changes, join duplication, filters, time zones and source row counts. Compare affected segments and validate against raw records.",
+      "concepts": [
+        "instrumentation",
+        "duplicates",
+        "filters",
+        "time zones",
+        "raw"
       ]
     }
   ],
@@ -305,6 +448,42 @@ QUESTIONS = {
         "recall",
         "F1"
       ]
+    },
+    {
+      "id": "ml_engineer_6",
+      "question": "How do gradient descent and learning rate affect model training?",
+      "reference": "Gradient descent updates parameters opposite the gradient of loss. Learning rate sets step size; too large can diverge and too small can train slowly. Monitor convergence.",
+      "concepts": [
+        "gradient",
+        "loss",
+        "learning rate",
+        "diverge",
+        "convergence"
+      ]
+    },
+    {
+      "id": "ml_engineer_7",
+      "question": "Compare bagging and boosting ensembles.",
+      "reference": "Bagging fits multiple models, often in parallel on resampled data, reducing variance. Boosting builds models sequentially to correct prior errors and often reduces bias.",
+      "concepts": [
+        "bagging",
+        "boosting",
+        "parallel",
+        "sequential",
+        "variance"
+      ]
+    },
+    {
+      "id": "ml_engineer_8",
+      "question": "How would you deploy and monitor a classification model?",
+      "reference": "Package preprocessing and model inference behind an API, version artifacts, monitor latency, input drift and prediction quality, and plan rollback for regressions.",
+      "concepts": [
+        "API",
+        "version",
+        "latency",
+        "drift",
+        "rollback"
+      ]
     }
   ],
   "Data Engineer": [
@@ -367,6 +546,41 @@ QUESTIONS = {
         "backfill",
         "idempotent"
       ]
+    },
+    {
+      "id": "data_engineer_6",
+      "question": "What is the difference between batch and streaming pipelines?",
+      "reference": "Batch processing handles bounded datasets at intervals, usually optimizing throughput. Streaming handles continuously arriving events with lower latency, but needs event-time and state management.",
+      "concepts": [
+        "batch",
+        "streaming",
+        "latency",
+        "throughput",
+        "event-time"
+      ]
+    },
+    {
+      "id": "data_engineer_7",
+      "question": "Why use a star schema in a data warehouse?",
+      "reference": "A star schema organizes numerical facts in a fact table and descriptive attributes in dimension tables. It supports understandable analytics queries and consistent measures.",
+      "concepts": [
+        "fact",
+        "dimension",
+        "star schema",
+        "measures"
+      ]
+    },
+    {
+      "id": "data_engineer_8",
+      "question": "What is CDC and when would you use it?",
+      "reference": "Change data capture observes inserts, updates and deletes in a source database and replicates changes incrementally downstream. It helps keep analytics systems synchronized without full reloads.",
+      "concepts": [
+        "change data capture",
+        "inserts",
+        "updates",
+        "deletes",
+        "incremental"
+      ]
     }
   ],
   "QA Engineer": [
@@ -425,6 +639,41 @@ QUESTIONS = {
         "below",
         "above",
         "limits"
+      ]
+    },
+    {
+      "id": "qa_engineer_6",
+      "question": "What is the difference between severity and priority in bug triage?",
+      "reference": "Severity measures technical impact of a defect, while priority reflects urgency of fixing it. A visually minor issue may have high priority before a major release.",
+      "concepts": [
+        "severity",
+        "impact",
+        "priority",
+        "urgency"
+      ]
+    },
+    {
+      "id": "qa_engineer_7",
+      "question": "How would you test an API endpoint?",
+      "reference": "Verify expected status codes and response schema, valid and invalid inputs, authorization, boundary values, error handling and idempotency where applicable.",
+      "concepts": [
+        "status codes",
+        "schema",
+        "invalid",
+        "authorization",
+        "boundary"
+      ]
+    },
+    {
+      "id": "qa_engineer_8",
+      "question": "What makes a test flaky, and how would you investigate it?",
+      "reference": "A flaky test passes and fails without relevant code changes, often due to timing, shared state, nondeterminism or external dependencies. Isolate state and replace unreliable waits with explicit conditions.",
+      "concepts": [
+        "flaky",
+        "timing",
+        "shared state",
+        "nondeterminism",
+        "waits"
       ]
     }
   ],
@@ -487,6 +736,42 @@ QUESTIONS = {
         "traffic",
         "deployment"
       ]
+    },
+    {
+      "id": "devops_cloud_engineer_6",
+      "question": "What is infrastructure as code and why is it useful?",
+      "reference": "Infrastructure as code declares cloud resources in version-controlled configuration, enabling reproducible provisioning, review and automated updates.",
+      "concepts": [
+        "infrastructure as code",
+        "version",
+        "reproducible",
+        "configuration",
+        "provisioning"
+      ]
+    },
+    {
+      "id": "devops_cloud_engineer_7",
+      "question": "How do liveness and readiness probes differ in Kubernetes?",
+      "reference": "A liveness probe determines when a container should restart. A readiness probe controls whether a pod is eligible to receive traffic. They address different health conditions.",
+      "concepts": [
+        "liveness",
+        "readiness",
+        "restart",
+        "traffic",
+        "pod"
+      ]
+    },
+    {
+      "id": "devops_cloud_engineer_8",
+      "question": "Why design a deployment rollback strategy?",
+      "reference": "Rollback restores a known stable release if a deployment causes errors or latency regressions. Use versioned artifacts, monitoring, and reversible database migrations.",
+      "concepts": [
+        "rollback",
+        "versioned",
+        "monitoring",
+        "database",
+        "stable"
+      ]
     }
   ],
   "Cybersecurity Analyst": [
@@ -547,6 +832,42 @@ QUESTIONS = {
         "values",
         "syntax"
       ]
+    },
+    {
+      "id": "cybersecurity_analyst_6",
+      "question": "Explain the difference between a vulnerability, threat and risk.",
+      "reference": "A vulnerability is a weakness, a threat is a potential cause of harm that might exploit it, and risk combines likelihood and impact of adverse outcomes.",
+      "concepts": [
+        "vulnerability",
+        "threat",
+        "risk",
+        "likelihood",
+        "impact"
+      ]
+    },
+    {
+      "id": "cybersecurity_analyst_7",
+      "question": "Why are prepared statements important for secure databases?",
+      "reference": "Prepared or parameterized queries bind user input as data rather than executable SQL syntax, mitigating SQL injection. They should accompany least-privilege database permissions.",
+      "concepts": [
+        "parameterized",
+        "input",
+        "data",
+        "SQL injection",
+        "permissions"
+      ]
+    },
+    {
+      "id": "cybersecurity_analyst_8",
+      "question": "What is defense in depth?",
+      "reference": "Defense in depth uses multiple complementary security controls across identity, endpoint, network, application and monitoring so one failed control does not fully expose a system.",
+      "concepts": [
+        "layers",
+        "identity",
+        "network",
+        "application",
+        "monitoring"
+      ]
     }
   ],
   "Product / Business Analyst": [
@@ -605,6 +926,42 @@ QUESTIONS = {
         "funnel",
         "releases",
         "test"
+      ]
+    },
+    {
+      "id": "product_business_analyst_6",
+      "question": "What is a user story and how are acceptance criteria used?",
+      "reference": "A user story describes a user's goal and value. Acceptance criteria give specific testable conditions for when the story is complete and align stakeholders with delivery.",
+      "concepts": [
+        "user",
+        "goal",
+        "acceptance criteria",
+        "testable",
+        "stakeholders"
+      ]
+    },
+    {
+      "id": "product_business_analyst_7",
+      "question": "How would you assess product feature adoption after launch?",
+      "reference": "Define eligible users, measure activation and sustained usage by cohort, review retention and guardrail metrics, and distinguish feature exposure from meaningful use.",
+      "concepts": [
+        "activation",
+        "cohort",
+        "retention",
+        "guardrail",
+        "usage"
+      ]
+    },
+    {
+      "id": "product_business_analyst_8",
+      "question": "Explain a north-star metric and a guardrail metric.",
+      "reference": "A north-star metric captures core customer value and strategic progress. Guardrail metrics monitor unintended negative effects, such as errors or churn, while optimizing the main objective.",
+      "concepts": [
+        "north-star",
+        "value",
+        "guardrail",
+        "negative",
+        "churn"
       ]
     }
   ]
