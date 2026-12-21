@@ -1,34 +1,42 @@
-# InterviewIQ — Interview Performance Evaluator
+# InterviewIQ — Mock Interview Studio
 
-An explainable, NLP-based mock interview practice app for Software Developer, Data Analyst and ML Engineer roles.
+**A professional, self-paced technical mock interview web application.**
+
+InterviewIQ helps candidates practice answering interview questions across 10 career tracks. It presents multiple prompts in sequence, withholds results until the round ends, and generates a detailed scorecard for review.
 
 ## Features
-- Role-specific interview question bank
-- Typed answers evaluated with word/bigram TF-IDF cosine similarity
-- Concept coverage, missing technical concepts and actionable feedback
-- Score breakdown, practice history, trend chart and CSV export
-- Streamlit UI with SQLite local storage
-
-> The scoring algorithm is a **baseline heuristic**, not a trained hiring model or reliable assessment of speaking ability. Concept matching is literal, so paraphrases can be missed. Reference answers are examples, not exhaustive rubrics.
+- **10 interview tracks**: Software Developer, Frontend Developer, Backend Developer, Data Analyst, ML Engineer, Data Engineer, QA Engineer, DevOps / Cloud Engineer, Cybersecurity Analyst, Product / Business Analyst.
+- **50 original technical questions** (five per track) with representative answer references and learning concepts.
+- **Mock interview rounds** with 3 or 5 randomly selected questions, one question per screen, and progress tracking.
+- **Final performance review** with average heuristic score, concept coverage, per-question feedback, sample answers and CSV export.
+- **Responsive Streamlit interface**, with a professional interview setup screen and no feedback spoilers between questions.
+- Session-only answers: this version does **not** write interview responses into the former shared SQLite history.
 
 ## Run locally
-
 ```bash
 python -m pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Free deployment
+## Free hosting
+Sign into [Streamlit Community Cloud](https://share.streamlit.io/), choose *Create app*, then select repository `samveditaaa/InterviewIQ`, branch `main`, entrypoint `app.py`. If previously deployed, Community Cloud normally redeploys updated `main` branch commits.
 
-On [Streamlit Community Cloud](https://share.streamlit.io/) deploy `samveditaaa/InterviewIQ`, branch `main` with `app.py` as entrypoint. Persistent shared storage is **not** provided by the local SQLite file in Streamlit Cloud. Never enter private information into a public demo. For per-user permanent history, add login and a managed database.
+## Scoring limitations
+This is an explainable baseline NLP exercise, **not** an AI recruiter, voice interview simulator, or validated estimate of interview success. TF-IDF cosine similarity and exact term coverage can undervalue correct paraphrases. Scorecard feedback is intended for learning only.
 
-## Tests
+## Question-bank references
+Topics were chosen with reference to occupational responsibilities and professional learning curricula. **All interview prompts and reference answers were independently authored**, not copied from third-party interview question collections.
 
-```bash
-python -m unittest discover -s tests -v
-```
+- [O*NET — Software Developers](https://www.onetonline.org/link/summary/15-1252.00)
+- [O*NET — Data Scientists](https://www.onetonline.org/link/summary/15-2051.00)
+- [Microsoft Learn — Data Engineering](https://learn.microsoft.com/en-us/training/paths/get-started-data-engineering/)
 
-## Tech stack
-Python, Streamlit, scikit-learn, TF-IDF, cosine similarity, Pandas, SQLite.
+## Source files
+- `app.py`: multi-question Streamlit interview experience
+- `questions.py`: 50 questions and reference concepts
+- `evaluator.py`: baseline TF-IDF scoring
+- `tests/test_evaluator.py`: evaluator unit tests
+- `requirements.txt`: runtime dependencies
+- `history.py`: legacy optional SQLite history module; not used by the new mock session
 
-**Author:** Samvedita Soumya
+**Author: Samvedita Soumya**
