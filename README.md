@@ -6,8 +6,8 @@ InterviewIQ helps candidates practice answering interview questions across 10 ca
 
 ## Features
 - **10 interview tracks**: Software Developer, Frontend Developer, Backend Developer, Data Analyst, ML Engineer, Data Engineer, QA Engineer, DevOps / Cloud Engineer, Cybersecurity Analyst, Product / Business Analyst.
-- **50 original technical questions** (five per track) with representative answer references and learning concepts.
-- **Mock interview rounds** with 3 or 5 randomly selected questions, one question per screen, and progress tracking.
+- **80 original technical questions** (eight per track) with representative answer references and learning concepts.
+- **Mock interview rounds** with 7 or 8 randomly selected questions, one question per screen, and progress tracking.
 - **Final performance review** with average heuristic score, concept coverage, per-question feedback, sample answers and CSV export.
 - **Responsive Streamlit interface**, with a professional interview setup screen and no feedback spoilers between questions.
 - Session-only answers: this version does **not** write interview responses into the former shared SQLite history.
@@ -33,7 +33,7 @@ Topics were chosen with reference to occupational responsibilities and professio
 
 ## Source files
 - `app.py`: multi-question Streamlit interview experience
-- `questions.py`: 50 questions and reference concepts
+- `questions.py`: 80 questions and reference concepts
 - `evaluator.py`: baseline TF-IDF scoring
 - `tests/test_evaluator.py`: evaluator unit tests
 - `requirements.txt`: runtime dependencies
