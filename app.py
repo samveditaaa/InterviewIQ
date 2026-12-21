@@ -43,9 +43,9 @@ if session is None:
     with left:
         role = st.selectbox("Target role", list(QUESTIONS))
     with right:
-        count = st.select_slider("Round length", options=[3,5], value=5, format_func=lambda n:f"{n} questions")
-    st.markdown("**What to expect:** five questions or a shorter three-question round, one question per screen, no feedback until the final review, and a downloadable scorecard.")
-    st.info("Questions are randomly selected from an original five-question bank for your chosen role.")
+        count = st.select_slider("Round length", options=[7,8], value=8, format_func=lambda n:f"{n} questions")
+    st.markdown("**What to expect:** eight questions or a shorter seven-question round, one question per screen, no feedback until the final review, and a downloadable scorecard.")
+    st.info("Questions are randomly selected from an original eight-question bank for your chosen role.")
     if st.button("Start mock interview", type="primary", use_container_width=True):
         start_session(role,count)
         st.rerun()
